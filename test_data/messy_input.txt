@@ -1,0 +1,9 @@
+JUMP
+PLACE 1,1
+PLACE one,1,NORTH
+PLACE 1,1,UP
+place 1, 1, north
+
+   move
+MOVE 2
+Report

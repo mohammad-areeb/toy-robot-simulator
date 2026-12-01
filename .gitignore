@@ -1,0 +1,9 @@
+# Local virtual environments
+toy/
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
